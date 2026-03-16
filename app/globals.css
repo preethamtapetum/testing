@@ -1,0 +1,9 @@
+/* All styles loaded via link tags in layout.jsx */
+/* This file intentionally minimal to avoid Turbopack CSS parsing issues with minified CSS */
+
+.tableborder table,
+.tableborder th,
+.tableborder td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
